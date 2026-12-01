@@ -1,0 +1,20 @@
+﻿using System;
+using System.Runtime.CompilerServices;
+
+namespace Exercicio2
+{
+    public class Programa{
+        static void Main(string []args)
+        {
+            int A = 5;
+            int B = 6;
+            int C = 7;
+            int D = 8;
+
+            int conta1 =  A - B;
+            int conta2 = conta1 *C*D;
+
+            Console.WriteLine(" Resultado:" + conta2);
+        }
+    }
+}
