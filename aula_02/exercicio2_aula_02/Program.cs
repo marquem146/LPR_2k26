@@ -6,9 +6,9 @@ namespace Exercicio2
     public class Programa{
         static void Main(string []args)
         {
-            int A = 5;
+            int A = 10;
             int B = 6;
-            int C = 7;
+            int C = 9;
             int D = 8;
 
             int conta1 =  A - B;

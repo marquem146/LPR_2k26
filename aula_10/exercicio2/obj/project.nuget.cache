@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "eBa9k7cKEcM=",
+  "dgSpecHash": "kMIuUxbBewo=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Alunos\\Desktop\\LPR_2k26\\aula_10\\exercicio2\\exercicio2.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\Marcos\\Desktop\\LPR_2k26\\aula_10\\exercicio2\\exercicio2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Marcos\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.23\\microsoft.netcore.app.ref.9.0.23.nupkg.sha512",
+    "C:\\Users\\Marcos\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.23\\microsoft.windowsdesktop.app.ref.9.0.23.nupkg.sha512",
+    "C:\\Users\\Marcos\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.23\\microsoft.aspnetcore.app.ref.9.0.23.nupkg.sha512",
+    "C:\\Users\\Marcos\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\9.0.23\\microsoft.netcore.app.host.win-x64.9.0.23.nupkg.sha512"
+  ],
   "logs": []
 }
